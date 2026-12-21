@@ -3,6 +3,25 @@
     <channel>
         <title>NIArtwork</title>
         <item>
+            <title>1.1.26</title>
+            <pubDate>Mon, 21 Dec 2026 13:38:38 +0100</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>1.1.26</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NIArtwork/NIArtwork-1.1.26.zip" length="5612306" type="application/octet-stream" sparkle:edSignature="GI6lm/D0BAQelvZov5ztV4CB87qz6RGOJQYO6022oKE0V9ZDSQj4EAxfyCj7ym2+AQx5qblIWskCIBAt0O5BAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NIArtwork/NIArtwork26-25.delta" sparkle:deltaFrom="25" length="13250" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WPKLLruHMmxE358Y4WkN8VJ2rFyRJKzA39eOXrLjUMbiw0IsXFF4K76CCVZl7PauPaU/mcgHrmNW9Zlgak7UAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.1</title>
+            <pubDate>Mon, 21 Dec 2026 13:32:15 +0100</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NIArtwork/NIArtwork-1.1.zip" length="5612274" type="application/octet-stream" sparkle:edSignature="J8oYu0+yMAHhL+ovRmP6Tzsmya2b2DSnzDDktypAXZ5Y26QP71JXYFizodEgZeVUPc+HY3WjDHD8qXpfQsFQAg=="/>
+        </item>
+        <item>
             <title>1</title>
             <pubDate>Mon, 21 Dec 2026 09:54:38 +0100</pubDate>
             <sparkle:version>24</sparkle:version>
