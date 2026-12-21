@@ -5,8 +5,8 @@
         <item>
             <title>1</title>
             <pubDate>Mon, 21 Dec 2026 09:54:38 +0100</pubDate>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>1</sparkle:shortVersionString>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NIArtwork/NIArtwork-1.zip" length="5616345" type="application/octet-stream" sparkle:edSignature="niFyCsxfbBKwxymDj6iE7AzU/poC9HiXRf8chbi3KXtgUaBlF9nc/gdmmLBvtVjGwx5HdMZMZy8VKzurfIqKCw=="/>
         </item>
