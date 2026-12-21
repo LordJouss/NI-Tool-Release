@@ -8,7 +8,7 @@
             <sparkle:version>6</sparkle:version>
             <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NImBankManager/NImBankManager-1.1.3.zip" length="5444408" type="application/octet-stream" sparkle:edSignature="gw0U/1gvFDM9Hn68RPT//9iuuUIyyQH81QQyCX8bNg4Hg1dcRXOaxqDHnB5YZgTsaJT0FwQrLR466ZPD5AycDg=="/>
+            <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NImBankManager/NImBankManager-1.1.3.zip" length="5444408" type="application/octet-stream" sparkle:edSignature="lL6eTTyVzaco9QaIiS1zkcsHzTNQKaS3iXJp+lBYL60MKTPZn6ji3FrKvy/dEkbIPgiAjqXJywDTOzzdq0FFBA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NImBankManager/NimBank%20Manager6-5.delta" sparkle:deltaFrom="5" length="12590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Yt/nMg4SY70bG2lFyK53257JWarzVLhZ75NDuSICW87p/NUdeXIFILDyQAKxvuZW+mKxvRnKjTqNDxrmD5rYBQ=="/>
             </sparkle:deltas>
