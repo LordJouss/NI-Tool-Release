@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>NimBank Manager</title>
+        <item>
+            <title>1.1.2</title>
+            <pubDate>Mon, 21 Dec 2026 12:23:53 +0100</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NImBankManager/NImBankManager-1.1.2.zip" length="5444578" type="application/octet-stream" sparkle:edSignature="RcJaBQnhuNun6PSJiItguP37TTk9IWOofUmKuPP5M2bxn6CKwHe7jf/XksJiSV4fExp2R1/0w5OAKI8VIQ6BAw=="/>
+        </item>
+    </channel>
+</rss>
