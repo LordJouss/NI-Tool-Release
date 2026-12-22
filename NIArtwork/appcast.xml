@@ -3,6 +3,19 @@
     <channel>
         <title>NIArtwork</title>
         <item>
+            <title>1.1.28</title>
+            <pubDate>Tue, 22 Dec 2026 02:10:09 +0100</pubDate>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>1.1.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NIArtwork/NIArtwork-1.1.28.zip" length="5651910" type="application/octet-stream" sparkle:edSignature="H6IS2JBxBFDMelGPF2OX9bA7+f1yhVY2tY8CVzpFhqbdI9it6pmEevlBTw3zqORZLkfd9mXJTinwmaBjbP2YCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NIArtwork/NIArtwork28-27.delta" sparkle:deltaFrom="27" length="526314" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5GMYRCFE4AmMcO4VX8AN7rrZfp6K6NYAqs7gr1bLNv5ddBHFkXN38clRbcjauNGUcF2i0ELVP263kjBohg8aDQ=="/>
+                <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NIArtwork/NIArtwork28-26.delta" sparkle:deltaFrom="26" length="581286" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5CYoldfqGDXl2kZlGhItKrBGBeIQgWbbP+reP9yT0BIxqWXb9haGG4CYnXYcCZGNMUPA/0KtnIcCqexudtSHDw=="/>
+                <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NIArtwork/NIArtwork28-25.delta" sparkle:deltaFrom="25" length="582234" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LetvWtFzpB+qOVKoMF1mjviWiXrJvLxUl6neaMKr28CSyTm451hCIbKh6wVWTXHBjWhwmduSOQxWd+GudJ9kDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.27</title>
             <pubDate>Mon, 21 Dec 2026 17:27:52 +0100</pubDate>
             <sparkle:version>27</sparkle:version>
@@ -24,14 +37,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NIArtwork/NIArtwork26-25.delta" sparkle:deltaFrom="25" length="13250" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WPKLLruHMmxE358Y4WkN8VJ2rFyRJKzA39eOXrLjUMbiw0IsXFF4K76CCVZl7PauPaU/mcgHrmNW9Zlgak7UAw=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.1</title>
-            <pubDate>Mon, 21 Dec 2026 13:32:15 +0100</pubDate>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NIArtwork/NIArtwork-1.1.zip" length="5612274" type="application/octet-stream" sparkle:edSignature="J8oYu0+yMAHhL+ovRmP6Tzsmya2b2DSnzDDktypAXZ5Y26QP71JXYFizodEgZeVUPc+HY3WjDHD8qXpfQsFQAg=="/>
         </item>
     </channel>
 </rss>
