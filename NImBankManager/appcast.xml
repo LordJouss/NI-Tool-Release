@@ -3,6 +3,19 @@
     <channel>
         <title>NimBank Manager</title>
         <item>
+            <title>1.1.8</title>
+            <pubDate>Sat, 26 Dec 2026 23:44:51 +0100</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NImBankManager/NImBankManager-1.1.8.zip" length="5822175" type="application/octet-stream" sparkle:edSignature="DF0kY1qpV8sqNePSIYJJf1uJtIVZWBWBYSeGPtLqQPbO9U16+DHlmVz6LOXXa5wYYIDdU6OOul+2S/FKUDfIAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NImBankManager/NimBank%20Manager8-7.delta" sparkle:deltaFrom="7" length="301354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hB73FbSwQD2HW6mXACOxJpoplTbcXCuQdmfhlL1CzLMk0Ag+gz2IOrxwfUCCdTX4colTGpjABFlDtWXTvcD0Bg=="/>
+                <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NImBankManager/NimBank%20Manager8-6.delta" sparkle:deltaFrom="6" length="579234" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pzwyAk2Jto5POKIJsMXb8rHydos+sIFF0e8gSqX6FhE1Eq5yNRdXa3mkUkog/GodkZI76CKdgljRHwaSuDQYDQ=="/>
+                <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NImBankManager/NimBank%20Manager8-5.delta" sparkle:deltaFrom="5" length="579826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DxcSrFLo4H59SuC0SVNOp7mWTeo3iuNbK62Kg63mKr9dXVvR4N7BfEIjNY0XTH+97uwWP/FOEcJePse8XoOZAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.7</title>
             <pubDate>Tue, 22 Dec 2026 02:12:43 +0100</pubDate>
             <sparkle:version>7</sparkle:version>
@@ -24,14 +37,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NImBankManager/NimBank%20Manager6-5.delta" sparkle:deltaFrom="5" length="12590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Yt/nMg4SY70bG2lFyK53257JWarzVLhZ75NDuSICW87p/NUdeXIFILDyQAKxvuZW+mKxvRnKjTqNDxrmD5rYBQ=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.1.2</title>
-            <pubDate>Mon, 21 Dec 2026 12:38:19 +0100</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/LordJouss/NI-Tool-Release/releases/download/NImBankManager/NImBankManager-1.1.2.zip" length="5444397" type="application/octet-stream" sparkle:edSignature="Kn5pHmYISiDkksI8nxF7O+fE2JIaW+wehZjNN+Q8M4JO29iI926Etg3cNBSY4/Pw89VWlzshAt+c/uCbhayICw=="/>
         </item>
     </channel>
 </rss>
